@@ -1,1 +1,0 @@
-A PHP tool that extracts absolute URLs from pasted CSS and opens them in new tabs for downloading.
