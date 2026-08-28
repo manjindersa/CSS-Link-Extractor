@@ -19,28 +19,11 @@ if ($cssInput !== '') {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="32x32" href="/impt/favicon.png">
 <title>CSS Link Extractor</title>
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-<div class="homebtn-wrapper">
-  <button class="homebtn" onclick="window.location.href='http://localhost/impt/'">
-    <span class="frame">
-      <span class="point top left"></span>
-      <span class="point top right"></span>
-      <span class="point bottom left"></span>
-      <span class="point bottom right"></span>
-    </span>
-    <span class="txt-box">
-      <span class="txt">Back to Home</span>
-      <span class="txt">Dashboard</span>
-    </span>
-  </button>
-</div>
-  
 
 <div class="wrapper">
   <div class="header">
